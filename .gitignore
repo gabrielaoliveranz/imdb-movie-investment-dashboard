@@ -1,0 +1,8 @@
+# Raw and exported data (IMDb non-commercial licence: do not redistribute)
+*.db
+*.csv
+*.pbix
+# Course files and personal documents
+*.docx
+*.xlsx
+CLAUDE.md
